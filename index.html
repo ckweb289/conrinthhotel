@@ -16,7 +16,15 @@
   <header id="header">
     <nav class="navbar container">
       <a href="#home" class="logo">
-        <span class="logo-icon">&#9760;</span>
+        <svg class="logo-svg" width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="24" height="3" rx="1.5" fill="currentColor"/>
+          <rect x="3" y="4" width="20" height="2" rx="1" fill="currentColor"/>
+          <rect x="3.5" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+          <rect x="11.25" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+          <rect x="19" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+          <rect x="3" y="19" width="20" height="2" rx="1" fill="currentColor"/>
+          <rect x="1" y="21" width="24" height="3" rx="1.5" fill="currentColor"/>
+        </svg>
         <span class="logo-text">Corinth</span>
       </a>
       <ul class="nav-links" id="navLinks">
@@ -93,7 +101,7 @@
                 <span class="stat-label">Luxury Rooms</span>
               </div>
               <div class="stat-item">
-                <span class="stat-number" id="stat2">16</span><span class="stat-plus">+</span>
+                <div class="stat-number-row"><span class="stat-number" id="stat2">16</span><span class="stat-plus">+</span></div>
                 <span class="stat-label">Years of Excellence</span>
               </div>
               <div class="stat-item">
@@ -210,6 +218,7 @@
           <div class="room-card" data-animate data-delay="1">
             <div class="room-image">
               <div class="room-placeholder room-classic"></div>
+              <div class="room-img-label">Classic Room</div>
               <div class="room-badge">From &euro;120<span>/night</span></div>
             </div>
             <div class="room-content">
@@ -236,6 +245,7 @@
             <div class="room-featured-label">Most Popular</div>
             <div class="room-image">
               <div class="room-placeholder room-deluxe"></div>
+              <div class="room-img-label">Deluxe Room</div>
               <div class="room-badge">From &euro;180<span>/night</span></div>
             </div>
             <div class="room-content">
@@ -261,6 +271,7 @@
           <div class="room-card" data-animate data-delay="3">
             <div class="room-image">
               <div class="room-placeholder room-suite"></div>
+              <div class="room-img-label">Corinth Suite</div>
               <div class="room-badge">From &euro;320<span>/night</span></div>
             </div>
             <div class="room-content">
@@ -298,34 +309,42 @@
         <div class="gallery-grid" id="galleryGrid">
           <div class="gallery-item gallery-item--large" data-index="0">
             <div class="gallery-placeholder gal-1"></div>
+            <div class="gallery-label">Hotel Lobby</div>
             <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
           </div>
           <div class="gallery-item" data-index="1">
             <div class="gallery-placeholder gal-2"></div>
+            <div class="gallery-label">Deluxe Room</div>
             <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
           </div>
           <div class="gallery-item" data-index="2">
             <div class="gallery-placeholder gal-3"></div>
+            <div class="gallery-label">Mediterranean Garden</div>
             <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
           </div>
           <div class="gallery-item gallery-item--tall" data-index="3">
             <div class="gallery-placeholder gal-4"></div>
+            <div class="gallery-label">Rooftop Pool</div>
             <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
           </div>
           <div class="gallery-item" data-index="4">
             <div class="gallery-placeholder gal-5"></div>
+            <div class="gallery-label">Corinth Suite</div>
             <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
           </div>
           <div class="gallery-item" data-index="5">
             <div class="gallery-placeholder gal-6"></div>
+            <div class="gallery-label">Spa &amp; Wellness</div>
             <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
           </div>
           <div class="gallery-item gallery-item--wide" data-index="6">
             <div class="gallery-placeholder gal-7"></div>
+            <div class="gallery-label">Restaurant Terrace</div>
             <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
           </div>
           <div class="gallery-item" data-index="7">
             <div class="gallery-placeholder gal-8"></div>
+            <div class="gallery-label">View of Acrocorinth</div>
             <div class="gallery-overlay"><span class="gallery-zoom">+</span></div>
           </div>
         </div>
@@ -447,6 +466,22 @@
       </div>
     </section>
 
+    <!-- ===================== CTA STRIP ===================== -->
+    <section class="cta-strip">
+      <div class="cta-strip-overlay"></div>
+      <div class="container cta-strip-inner">
+        <div class="cta-strip-content" data-animate>
+          <p class="cta-strip-label">Limited Availability — Summer 2026</p>
+          <h2 class="cta-strip-title">Reserve Your Stay in Ancient Corinth</h2>
+          <p class="cta-strip-desc">Experience the heart of Greek history from the comfort of luxury. Early bookings receive complimentary breakfast for two.</p>
+        </div>
+        <div class="cta-strip-action" data-animate data-delay="2">
+          <a href="#rooms" class="btn btn-primary cta-strip-btn">Book Your Room</a>
+          <a href="#contact" class="btn btn-outline cta-strip-link">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== ATTRACTIONS ===================== -->
     <section id="attractions" class="attractions section-padding bg-light">
       <div class="container">
@@ -460,6 +495,7 @@
           <div class="attraction-card" data-animate data-delay="1">
             <div class="attraction-image">
               <div class="attraction-placeholder attr-1"></div>
+              <div class="attraction-img-label">Ancient Corinth</div>
               <div class="attraction-badge">3 km away</div>
             </div>
             <div class="attraction-content">
@@ -475,6 +511,7 @@
           <div class="attraction-card" data-animate data-delay="2">
             <div class="attraction-image">
               <div class="attraction-placeholder attr-2"></div>
+              <div class="attraction-img-label">Acrocorinth</div>
               <div class="attraction-badge">5 km away</div>
             </div>
             <div class="attraction-content">
@@ -490,6 +527,7 @@
           <div class="attraction-card" data-animate data-delay="3">
             <div class="attraction-image">
               <div class="attraction-placeholder attr-3"></div>
+              <div class="attraction-img-label">Gulf of Corinth</div>
               <div class="attraction-badge">2 km away</div>
             </div>
             <div class="attraction-content">
@@ -505,6 +543,7 @@
           <div class="attraction-card" data-animate data-delay="4">
             <div class="attraction-image">
               <div class="attraction-placeholder attr-4"></div>
+              <div class="attraction-img-label">Corinth Canal</div>
               <div class="attraction-badge">8 km away</div>
             </div>
             <div class="attraction-content">
@@ -694,7 +733,15 @@
 
       <div class="footer-brand">
         <a href="#home" class="footer-logo">
-          <span class="logo-icon">&#9760;</span>
+          <svg class="logo-svg" width="22" height="22" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="24" height="3" rx="1.5" fill="currentColor"/>
+            <rect x="3" y="4" width="20" height="2" rx="1" fill="currentColor"/>
+            <rect x="3.5" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+            <rect x="11.25" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+            <rect x="19" y="6" width="3.5" height="13" rx="1" fill="currentColor"/>
+            <rect x="3" y="19" width="20" height="2" rx="1" fill="currentColor"/>
+            <rect x="1" y="21" width="24" height="3" rx="1.5" fill="currentColor"/>
+          </svg>
           <span>Corinth</span>
         </a>
         <p class="footer-tagline">Where Ancient Elegance Meets Modern Luxury</p>
